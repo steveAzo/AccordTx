@@ -1,0 +1,4 @@
+{"type":"PREPARED","txn_id":"txn-1","writes":{"x":"10","y":"20"}}
+{"type":"COMMIT","txn_id":"txn-1"}
+{"type":"PREPARED","txn_id":"txn-2","writes":{"z":"99"}}
+{"type":"ABORT","txn_id":"txn-2"}
